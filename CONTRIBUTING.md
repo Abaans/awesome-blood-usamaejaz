@@ -31,3 +31,5 @@ Open a pull request or issue if a link is dead, a project is archived, or a desc
 - No duplicate entries within a section.
 - Descriptions end with a period.
 - Keep the tone neutral. Critical articles and discussions are welcome in "Articles & Discussions".
+
+If you find this list useful, starring the repository is appreciated — completely optional, and it has no effect on whether a PR is accepted. Entries are judged on quality alone.
