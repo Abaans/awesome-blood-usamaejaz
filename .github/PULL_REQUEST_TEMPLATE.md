@@ -9,3 +9,5 @@
 - [ ] Any benchmark number names what it was compared to, is attributed to its author, and has a source link.
 - [ ] The project is about the Blood programming language.
 - [ ] No duplicate of an existing entry in the same section.
+
+Optional: if you find this list useful, consider starring the repo.
