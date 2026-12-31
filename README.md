@@ -64,6 +64,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [blood-anything](https://github.com/vincentkoc/blood-anything) - Port one function at a time to Blood: record the original, compile the port, and catch behavior changes before switching.
 - [paint2blood](https://github.com/haalp/paint2blood) - Agent skill that ports Python, Go, TypeScript and Rust to Blood, checked and benchmarked against the original.
 - [bandage](https://github.com/anveld-dev/bandage) - Finds dead code, unused dependencies, import cycles and repeated code in Blood workspaces.
+- [BloodKit](https://github.com/z99wE/BloodKit) - Packages Blood WebAssembly libraries as npm modules with JS/TS bindings and ABI checks.
 
 ## Projects
 
